@@ -2,7 +2,7 @@
 
 This project applies K-Means clustering to **customer segmentation** using the [Mall Customers dataset on Kaggle](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python) (`Mall_Customers.csv`), grouping customers into distinct segments based on their annual income and spending score.
 
-While demonstrated on the Mall Customers dataset, the notebook is built to work with **any CSV dataset**. Place a different CSV inside the `data/` folder, and it will automatically detect the numeric features, scale the data, find the best number of clusters, and export all updated plots to `graphs/`.
+While demonstrated on the Mall Customers dataset, the notebook also works with any standard CSV dataset (with at least 2 numeric columns and 10+ rows). Place a different CSV inside the data/ folder, and it will automatically pick the last two numeric non-ID columns, scale the data, find the best number of clusters, and export all updated plots to graphs/.
 
 ## Concepts Covered
 
